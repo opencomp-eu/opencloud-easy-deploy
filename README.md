@@ -340,6 +340,12 @@ bash diagnose.sh
 curl -fsS "https://eurooffice.example.com/hosting/discovery" | head
 ```
 
-## License
+## Licence
 
-See upstream [opencloud-compose](https://github.com/opencloud-eu/opencloud-compose) for OpenCloud licensing. This deployment tooling is provided as-is.
+Copyright (C) 2026 OpenComp ApS.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. See [LICENSE](LICENSE).
+
+SPDX-License-Identifier: AGPL-3.0-or-later
+
+This repository contains deployment tooling only. The software it installs (container images) is licensed by its own authors under their own terms. The `opencloud-compose` submodule belongs to the OpenCloud project and keeps its own licence.
